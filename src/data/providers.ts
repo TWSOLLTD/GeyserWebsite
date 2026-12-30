@@ -1140,6 +1140,21 @@ export const providersData: HostingProvider[] = [
         config: { udp: ports.newPort, confirmed: false }
     },
     {
+        name: 'THOST',
+        url: 'https://www.t-host.co.uk/',
+        updated: '2026-12-30',
+        links: {
+            article: 'https://docs.t-host.co.uk/minecraft/let-bedrock-players-join-crossplay/',
+            support: 'https://www.t-host.co.uk/contact/'
+        },
+        install: translate({
+            id: 'providers.provider.thost.install',
+            message: "Choose a Minecraft Crossplay plan. Geyser and Floodgate are installed, configured and updated at every start for you."
+        }),
+        config: { preconfigured: true, port: ports.fromHost },
+        notices: { info: onlyServesRegion('the United Kingdom') }
+    },
+    {
         name: 'TNAHosting',
         url: 'https://tnahosting.net/',
         updated: '2024-12-23',
